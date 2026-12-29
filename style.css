@@ -3,6 +3,22 @@
   padding: 0;
   box-sizing: border-box;
 }
+html {
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+@media (min-width: 768px) {
+  html {
+    scrollbar-width: auto;
+    scroll-behavior: smooth;
+  }
+}
+
+.box-area {
+  min-height: 100vh;
+}
 
 body {
   background-color: #08090a;
@@ -19,6 +35,7 @@ body {
 .header-inner {
   display: flex;
   margin: 0 auto;
+  align-items: center;
   max-width: 1320px;
   padding: 20px 16px;
   gap: 20px;
@@ -51,7 +68,7 @@ body {
 
 .nav-list {
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 300;
   background-color: transparent;
   color: #9c9c9c;
@@ -59,7 +76,7 @@ body {
   width: fit-content;
   text-align: center;
   line-height: 30px;
-  border-radius: 14px;
+  border-radius: 15px;
   transition: color 0.1s ease-in, background-color 0.1s ease-in ;
 }
 
@@ -68,6 +85,194 @@ body {
   color: #ffffff;
 }
 
+#boundary-line {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  #boundary-line {
+    display: flex;
+    border: 1px solid;
+    border-color: #9c9c9c88;
+    height: 18px;
+  }
+}
+
 .nav-actions {
   display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-log-in {
+  border: none;
+  padding: 8px 10px;
+  border-radius: 15px;
+  width: fit-content;
+  background-color: transparent;
+  color: #9c9c9c;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 300;
+  transition: color 0.1s ease-in, background-color 0.1s ease-in;
+}
+
+.btn-log-in:hover {
+  background-color: #9c9c9c73;
+  color: #ffffff;
+}
+
+.btn-sign-up{
+  border: none;
+  padding: 8px 15px;
+  border-radius: 15px;
+  width: fit-content;
+  background-color: #dddddd;
+  color: #08090a;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.1s ease-in;
+}
+
+.btn-sign-up:hover {
+  background-color: #ffffff;
+}
+
+.btn-icon-list {
+  display: flex;
+}
+
+@media (min-width: 768px) {
+  .btn-icon-list {
+    display: none;
+    color: #ffffff;
+  }
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 50px 16px;
+  gap: 20px;
+}
+
+.hero-section h1 {
+  font-size: 23px;
+  font-weight: 600;
+  max-width: 290px;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hero-action-left {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-get-started {
+  border: none;
+  background-color: #dddddd;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-contact-sales {
+  border: 1px solid;
+  border-color: #9c9c9c3b;
+  background-color: #9c9c9c2a;
+  color: #ffffff;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hero-action-right {
+  display: flex;
+  background-color: transparent;
+  width: fit-content;
+  padding: 3px 5px;
+  border: none;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.box-new-hero-action {
+  display: flex;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #383838c5;
+  border-radius: 15px;
+  padding: 1px 5px;
+  align-items: center;
+}
+
+.btn-workbench {
+  background-color: transparent;
+  color: #9c9c9c;
+  border: none;
+  cursor: pointer;
+}
+
+.icon-arrow-action-hero {
+  font-size: 18px;
+  color: #9c9c9c;
+}
+
+@media (min-width: 768px) {
+  .hero-section h1{
+    font-size: 40px;
+    max-width: 550px;
+    margin-top: 65px;
+    font-weight: 600;
+    padding-bottom: 15px;
+    gap: 20px;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .hero-action-left {
+    display: flex;
+    gap: 10px;
+  }
+
+  .hero-action-right {
+    display: flex;
+    background-color: transparent;
+    border: 1px solid;
+    border-color: #9c9c9c63;
+    border-radius: 20px;
+    padding: 5px 10px;
+    align-items: center;
+  }
+
+  .btn-get-started {
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 15px;
+  }
+  
+  .btn-contact-sales {
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 15px;
+  }
 }
