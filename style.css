@@ -139,16 +139,21 @@ body {
   background-color: #ffffff;
 }
 
-.btn-icon-list {
+.btn-list-header {
   display: flex;
+  border: none;
+  color: #ffffff;
+  background-color: transparent;
+  font-size: 20px;
+  cursor: pointer;
 }
 
 @media (min-width: 768px) {
-  .btn-icon-list {
+  .btn-list-header {
     display: none;
-    color: #ffffff;
   }
 }
+
 
 .hero-section {
   display: flex;
@@ -208,6 +213,7 @@ body {
   border: none;
   gap: 10px;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .box-new-hero-action {
@@ -276,3 +282,36 @@ body {
     padding: 10px 15px;
   }
 }
+
+.img-hero-section {
+  display: flex;
+  background-color: transparent;
+  padding: 20px 0 10px 5px;
+  overflow: hidden;
+  padding-bottom: 50px;
+}
+
+.img-hero {
+  object-fit: cover;
+  width: 800px;
+  height: 100%;
+}
+
+.hero-logo-list {
+  background-color: red;
+}
+
+@media (min-width: 768px) {
+  .img-hero-section {
+    background-color: transparent;
+    margin-top: 60px;
+    padding: 10px 0 60px;
+  }
+  
+  .img-hero {
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+
