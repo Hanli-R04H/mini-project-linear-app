@@ -298,7 +298,29 @@ body {
 }
 
 .hero-logo-list {
-  background-color: red;
+  background-color: transparent;
+
+}
+
+.nav-hero-logo-icon {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  color: #ffffff;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+}
+
+.nav-hero-logo-icon a {
+  color: #ffffff;
+}
+
+.icon-varcel {
+  display: flex;
+}
+
+.icon-ramp {
+  display: flex;
 }
 
 @media (min-width: 768px) {
